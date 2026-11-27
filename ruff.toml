@@ -1,0 +1,13 @@
+line-length = 140
+src = ["src"]
+extend-exclude = [".venv", "harness"]
+
+[lint]
+select = ["E", "F", "I"]
+
+[lint.isort]
+# Listed explicitly: the starter ships tests before the modules exist (L-4).
+known-first-party = ["call_list", "churn", "common", "config", "data", "download", "features", "labels", "leakage_demo", "monitor", "profile_data", "revenue"]
+
+[lint.per-file-ignores]
+"tools/*" = ["E501"]

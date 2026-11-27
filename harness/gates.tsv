@@ -1,0 +1,5 @@
+name	when	command
+# when: converge | pre-push | both
+# tests: only the tests cited by building or green rows (harness/due_tests.py); all tests ship up front.
+lint	both	.venv/bin/ruff check .
+tests	both	python3 harness/due_tests.py -q

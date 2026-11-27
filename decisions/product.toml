@@ -1,0 +1,58 @@
+# Product decisions: the PM and the class make these; the code reads them.
+# Each [Dn] table is one decision node in docs/graph/graph.md. A value of "TBD" means
+# the decision is still open: the scripts that depend on it stop, and the node's
+# test stays red, so node_start.py says NO-GO for every build node downstream.
+# Full reasoning for each one lives in docs/decisions.md under the same number.
+
+
+[D0]
+question = "What would you build first to fill the 200 calls?"
+choice = "TBD"
+calls_per_month = "TBD"
+success_measure = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D1]
+question = "23% of rows have no customer ID. What should we do?"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D2]
+question = "Which window should define churn?"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D3]
+question = "The model now scores 0.89 instead of 0.75. Ship it?"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D4]
+question = "Customer Success can make 200 calls. Which matters more?"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D5]
+question = "Which list should Customer Success call?"
+choice = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D6]
+question = "Finance wants next quarter's revenue. Which metric decides?"
+choice = "TBD"
+pass_mark = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
+
+[D7]
+question = "Monitoring shows drift. What do you do now?"
+choice = "TBD"
+alert_total_error = "TBD"
+rationale = "TBD"
+decided_by = "TBD"
