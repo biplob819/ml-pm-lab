@@ -1,0 +1,10 @@
+node-converge W0.1 — 2026-11-28T11:10:41
+ 1 claims-work    PASS  1/1 rows active
+ 2 eligibility    PASS  eligible
+ 3 proofs         PASS  1 green rows, every dimension proven
+ 4 secrets        PASS  no credentials found
+ 5 lint           PASS  .venv/bin/ruff check .
+ 6 tests          PASS  python3 harness/due_tests.py -q
+ 7 changed-tests  PASS  14 files changed since b767a4c7f1; tests changed with source
+ 8 records        PASS  records complete
+RESULT: PASS (0 failing gates)

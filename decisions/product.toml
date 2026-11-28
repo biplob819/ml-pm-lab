@@ -7,23 +7,23 @@
 
 [D0]
 question = "What would you build first to fill the 200 calls?"
-choice = "TBD"
-calls_per_month = "TBD"
-success_measure = "TBD"
-rationale = "TBD"
-decided_by = "TBD"
+choice = "rule_baseline_first"
+calls_per_month = 200
+success_measure = "share of churner revenue covered by the 200 calls"
+rationale = "Share a simple rule baseline (no order in 60 days) first: it fills the 200 calls today and sets the bar any churn or revenue model must beat"
+decided_by = "class vote 2026-11-28 (owner call)"
 
 [D1]
 question = "23% of rows have no customer ID. What should we do?"
-choice = "TBD"
-rationale = "TBD"
-decided_by = "TBD"
+choice = "drop"
+rationale = "Rows with no customer ID cannot be tied to an account, so they can never be churn-scored or called; dropping them loses about 14% of revenue but no callable account"
+decided_by = "class vote 2026-11-28 (owner call)"
 
 [D2]
 question = "Which window should define churn?"
-choice = "TBD"
-rationale = "TBD"
-decided_by = "TBD"
+choice = 90
+rationale = "90 days covers the normal monthly-to-bimonthly reorder gap of wholesale buyers (30 days flags 79% of active accounts), yet still flags lost accounts in time to call them"
+decided_by = "class vote 2026-11-28 (owner call)"
 
 [D3]
 question = "The model now scores 0.89 instead of 0.75. Ship it?"

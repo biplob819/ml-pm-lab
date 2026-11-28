@@ -1,3 +1,6 @@
 # D0.1 run state
 
-**Now:** spec written
+**Now:** green
+
+## History
+- 2026-11-28: node_converge PASS; rows green with proofs.
