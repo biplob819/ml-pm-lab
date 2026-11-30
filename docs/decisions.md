@@ -47,3 +47,48 @@
 **Why:** 90 days covers the normal monthly-to-bimonthly reorder gap of wholesale buyers (30 days flags 79% of active accounts), yet still flags lost accounts in time to call them
 **Strongest argument against:** (from the minority view in class)
 **Reopen if:** (agreed in class)
+
+## D-3: The model now scores 0.89 instead of 0.75. Ship it?
+
+**Date:** 2026-11-28 · **Decided by:** owner with the class (owner call) · **Node:** D3.1
+
+**Decision:** choice = reject_leaky_feature
+**Why:** The whole-dataset order count includes orders placed after the cut-off, so the 0.89 is the model reading the answer; on prediction day it is not knowable, so ship the honest 0.75 model
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)
+
+## D-4: Customer Success can make 200 calls. Which matters more?
+
+**Date:** 2026-11-28 · **Decided by:** owner with the class (owner call) · **Node:** D4.1
+
+**Decision:** choice = precision_at_200
+**Why:** Only 200 calls a month against about 1,900 churners, so recall is capped near 10% whatever we do; what we control is that each call reaches a real churner
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)
+
+## D-5: Which list should Customer Success call?
+
+**Date:** 2026-11-28 · **Decided by:** owner with the class (owner call) · **Node:** D5.1
+
+**Decision:** choice = revenue_at_risk
+**Why:** Combine the ML churn probability with recent revenue to call the clients whose loss costs most: covers 44.6% of churner revenue (the D0 success measure) against 1.4% for probability alone, accepting lower precision (0.47)
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)
+
+## D-6: Finance wants next quarter's revenue. Which metric decides?
+
+**Date:** 2026-11-28 · **Decided by:** owner with the class (owner call) · **Node:** D6.1
+
+**Decision:** choice = total_error, pass_mark = 0.15
+**Why:** Finance plans on the quarterly total; repeat-last-90-days is off by +11.5% and passes a 15% mark, the ML model is off by -32.2% and fails, so finance uses repeat-last-90-days
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)
+
+## D-7: Monitoring shows drift. What do you do now?
+
+**Date:** 2026-11-30 · **Decided by:** owner with the class (owner call) · **Node:** D7.1
+
+**Decision:** choice = keep_churn_switch_revenue_to_baseline_and_retrain, alert_total_error = 0.15
+**Why:** Churn AUC holds at 0.73-0.75 so the churn model stays; the revenue model misses the total by 34-54% every month, so finance stays on repeat-last-90-days while we retrain and improve the revenue model until its total error is back inside the 15% pass mark
+**Strongest argument against:** (from the minority view in class)
+**Reopen if:** (agreed in class)

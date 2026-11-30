@@ -1,0 +1,22 @@
+node-converge N4.1 — 2026-11-28T11:46:41
+ 1 claims-work    PASS  1/1 rows active
+ 2 eligibility    PASS  eligible
+ 3 proofs         PASS  1 green rows, every dimension proven
+ 4 secrets        PASS  no credentials found
+ 5 lint           FAIL  `.venv/bin/ruff check .` exited 1
+                      E501 Line too long (147 > 140)
+                        --> src/revenue.py:61:141
+                         |
+                      59 | …['share_accounts_zero_actual']:.0%} of accounts buy nothing")
+                      60 | …-last-90d {report['baseline_total_error']:+.1%}")
+                      61 | …90d £{report['mae_baseline']:,.0f} · zero £{report['mae_zero']:,.0f}")
+                         |                                                                 ^^^^^^^
+                      62 | …
+                      63 | …)
+                         |
+                      
+                      Found 1 error.
+ 6 tests          PASS  python3 harness/due_tests.py -q
+ 7 changed-tests  PASS  27 files changed since 5fd0c5b1d3; tests changed with source
+ 8 records        PASS  records complete
+RESULT: FAIL (1 failing gate)

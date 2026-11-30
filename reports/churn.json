@@ -1,0 +1,30 @@
+{
+  "test_accounts": 3349,
+  "test_churners": 1933,
+  "auc_train": 0.8245,
+  "auc_test": 0.752,
+  "auc_recency_score": 0.6896,
+  "rule": {
+    "name": "no order in 60 days",
+    "flagged": 2112,
+    "precision": 0.6951,
+    "recall": 0.7594
+  },
+  "thresholds": {
+    "0.3": {
+      "flagged": 2052,
+      "precision": 0.7266,
+      "recall": 0.7713
+    },
+    "0.5": {
+      "flagged": 1168,
+      "precision": 0.7945,
+      "recall": 0.4801
+    },
+    "0.7": {
+      "flagged": 270,
+      "precision": 0.8519,
+      "recall": 0.119
+    }
+  }
+}

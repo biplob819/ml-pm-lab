@@ -1,0 +1,13 @@
+{
+  "test_accounts": 3349,
+  "share_accounts_zero_actual": 0.5772,
+  "actual_total": 1424970.57,
+  "model_total": 966085.53,
+  "baseline_total": 1589296.28,
+  "zero_total": 0.0,
+  "model_total_error": -0.322,
+  "baseline_total_error": 0.1153,
+  "mae_model": 320.16,
+  "mae_baseline": 365.94,
+  "mae_zero": 425.49
+}

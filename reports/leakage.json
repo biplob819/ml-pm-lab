@@ -1,0 +1,7 @@
+{
+  "feature": "n_orders_all_time",
+  "test_auc_clean": 0.752,
+  "test_auc_with_leaky_feature": 0.8974,
+  "jump": 0.1454,
+  "saved_to_tables": false
+}

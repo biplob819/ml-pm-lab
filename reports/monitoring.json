@@ -1,0 +1,60 @@
+{
+  "churn_days_D2": 90,
+  "pass_mark_D6": 0.15,
+  "months": [
+    {
+      "cutoff": "2011-04-01",
+      "accounts": 3304,
+      "churn_rate": 0.5605,
+      "churn_auc": 0.7465,
+      "revenue_actual": 1468715.01,
+      "revenue_error_model": -0.3753,
+      "revenue_error_baseline": 0.0976
+    },
+    {
+      "cutoff": "2011-05-01",
+      "accounts": 3049,
+      "churn_rate": 0.5208,
+      "churn_auc": 0.7539,
+      "revenue_actual": 1586887.02,
+      "revenue_error_model": -0.4238,
+      "revenue_error_baseline": -0.0354
+    },
+    {
+      "cutoff": "2011-06-01",
+      "accounts": 2659,
+      "churn_rate": 0.4994,
+      "churn_auc": 0.7511,
+      "revenue_actual": 1547285.8,
+      "revenue_error_model": -0.3367,
+      "revenue_error_baseline": 0.0993
+    },
+    {
+      "cutoff": "2011-07-01",
+      "accounts": 2724,
+      "churn_rate": 0.4827,
+      "churn_auc": 0.742,
+      "revenue_actual": 1737548.93,
+      "revenue_error_model": -0.3963,
+      "revenue_error_baseline": 0.027
+    },
+    {
+      "cutoff": "2011-08-01",
+      "accounts": 2771,
+      "churn_rate": 0.4417,
+      "churn_auc": 0.7385,
+      "revenue_actual": 2042059.82,
+      "revenue_error_model": -0.4313,
+      "revenue_error_baseline": -0.0534
+    },
+    {
+      "cutoff": "2011-09-01",
+      "accounts": 2772,
+      "churn_rate": 0.3929,
+      "churn_auc": 0.7282,
+      "revenue_actual": 2453424.69,
+      "revenue_error_model": -0.542,
+      "revenue_error_baseline": -0.2406
+    }
+  ]
+}

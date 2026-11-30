@@ -1,0 +1,50 @@
+{
+  "k": 200,
+  "test_accounts": 3349,
+  "top_k": {
+    "probability": {
+      "churners_in_list": 169,
+      "precision_at_k": 0.845,
+      "recall": 0.0874,
+      "churner_recent_revenue_in_list": 5380.66,
+      "share_of_all_churner_recent_revenue": 0.0141
+    },
+    "revenue_at_risk": {
+      "churners_in_list": 93,
+      "precision_at_k": 0.465,
+      "recall": 0.0481,
+      "churner_recent_revenue_in_list": 170106.48,
+      "share_of_all_churner_recent_revenue": 0.4456
+    },
+    "rule_then_revenue": {
+      "churners_in_list": 102,
+      "precision_at_k": 0.51,
+      "recall": 0.0528,
+      "churner_recent_revenue_in_list": 58524.18,
+      "share_of_all_churner_recent_revenue": 0.1533
+    }
+  },
+  "slices": {
+    "uk": {
+      "accounts": 3070,
+      "churn_rate": 0.5792,
+      "auc": 0.7484
+    },
+    "other_countries": {
+      "accounts": 279,
+      "churn_rate": 0.5556,
+      "auc": 0.7963
+    },
+    "small_accounts": {
+      "accounts": 1674,
+      "churn_rate": 0.7652,
+      "auc": 0.5981
+    },
+    "large_accounts": {
+      "accounts": 1675,
+      "churn_rate": 0.3893,
+      "auc": 0.7127
+    }
+  },
+  "ranking_D5": "revenue_at_risk"
+}
